@@ -1,0 +1,47 @@
+<svg fill="none" viewBox="0 0 846 150" width="846" height="150" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>
+        .container {
+          font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          box-sizing: border-box;
+          margin: 0;
+          padding: 16px 28px;
+          width: 846px;
+          height: 150px;
+          background: linear-gradient(135deg, #1a1b27 0%, #24283b 100%);
+          border: 1px solid #3b4261;
+          border-radius: 10px;
+          color: #c0caf5;
+          line-height: 1.65;
+          text-align: center;
+        }
+        .quotes-eng {
+          font-size: 18px;
+          font-weight: 600;
+          color: #70a5fd;
+        }
+        .quotes-vi {
+          font-size: 16.5px;
+          color: #38bdae;
+          margin-top: 2px;
+        }
+        .signature {
+          font-size: 15px;
+          font-style: italic;
+          color: #bf91f3;
+          margin-top: 6px;
+        }
+      </style>
+      <div class="container">
+        <div class="quotes-eng">"First, solve the problem. Then, write the code — and engineer it to scale."</div>
+        <div class="quotes-vi">"Giải quyết bài toán trước, viết code sau — và xây dựng hệ thống thật bền vững."</div>
+        <div class="signature">— Nguyễn Tuấn Thiền —</div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
